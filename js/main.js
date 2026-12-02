@@ -6,7 +6,7 @@ const fields = [
   { input: document.querySelector("#full-name"), error: document.querySelector("#name-error"), label: "Full name" },
   { input: document.querySelector("#email"), error: document.querySelector("#email-error"), label: "Email address" },
   // Step 3: Uncomment this entry to use the existing required-field validation and error handling.
-  // { input: document.querySelector("#password"), error: document.querySelector("#password-error"), label: "Password" },
+  { input: document.querySelector("#password"), error: document.querySelector("#password-error"), label: "Password" },
   { input: document.querySelector("#subject"), error: document.querySelector("#subject-error"), label: "Subject" },
   { input: document.querySelector("#message"), error: document.querySelector("#message-error"), label: "Message" }
 ];
